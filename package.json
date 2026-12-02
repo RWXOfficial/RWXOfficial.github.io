@@ -1,0 +1,1 @@
+{"name":"rwx-token-static","version":"1.0.0","private":true,"description":"RWX Token – German static website","scripts":{"dev":"node preview-server.cjs"}}
