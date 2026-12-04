@@ -18,4 +18,4 @@ http.createServer((req,res)=>{
     if(error){ fs.readFile(path.join(root,'404.html'),(err,body)=>{res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'});res.end(err?'Seite nicht gefunden':body)});return; }
     res.writeHead(200,{'Content-Type':mime[path.extname(file)]||'application/octet-stream','Cache-Control':'no-cache'});res.end(data);
   });
-}).listen(port,'0.0.0.0',()=>process.stdout.write(`RWX Token Vorschau auf Port ${port}\n`));
+}).listen(port,'0.0.0.0',()=>process.stdout.write(`RWX-Token Vorschau auf Port ${port}\n`));

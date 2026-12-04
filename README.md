@@ -1,4 +1,4 @@
-# RWX Token · Deutsche Website
+# RWX-Token · Deutsche Website
 
 Eine vollständige statische Website für **https://RWXOfficial.github.io/**. Die Auslieferung benötigt ausschließlich HTML, CSS und JavaScript. Es gibt keinen erforderlichen Buildschritt und keine Produktionsabhängigkeiten.
 
@@ -26,7 +26,7 @@ Für die angegebene GitHub-Pages-Adresse ist keine CNAME-Datei erforderlich. Die
 | `datenschutz.html` | Informationen zu Hosting und lokalen Websitefunktionen |
 | `404.html` | Eigene Fehlerseite |
 
-Alle FAQ-Fragen und Antworten enthalten „RWX Token“. Jede Antwort umfasst mehr als 80 deutsche Wörter. Die Bilder zeigen ausschließlich symbolische Tokenmotive; Unternehmens- oder Büromockups sind nicht enthalten.
+Alle FAQ-Fragen und Antworten enthalten „RWX-Token“. Jede Antwort umfasst mehr als 80 deutsche Wörter. Die Bilder zeigen ausschließlich symbolische Tokenmotive; Unternehmens- oder Büromockups sind nicht enthalten.
 
 ## Gestaltung und Funktionen
 
@@ -68,4 +68,4 @@ Wenn ein Artikel hinzugefügt oder umbenannt wird, müssen seine Links, Metadate
 
 ## Inhaltliche Grundlage
 
-RWX Token wird als Tokenprojekt dargestellt. Nicht bestätigte Vertragsadressen, Netzwerke, Verteilungszahlen, institutionelle Partnerschaften oder technische Prüfberichte wurden nicht erfunden. Optimus und der Technologiepfad sind als Konzept erläutert. Rechtlich verantwortliche Betreiberangaben und eine verifizierte Kontaktmöglichkeit können anhand bestätigter Informationen ergänzt werden.
+RWX-Token wird als Tokenprojekt dargestellt. Nicht bestätigte Vertragsadressen, Netzwerke, Verteilungszahlen, institutionelle Partnerschaften oder technische Prüfberichte wurden nicht erfunden. Optimus und der Technologiepfad sind als Konzept erläutert. Rechtlich verantwortliche Betreiberangaben und eine verifizierte Kontaktmöglichkeit können anhand bestätigter Informationen ergänzt werden.

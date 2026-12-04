@@ -1,4 +1,4 @@
-# RWX Token · Qualitätsprüfung
+# RWX-Token · Qualitätsprüfung
 
 Stand: 2. Dezember 2026
 
@@ -9,7 +9,7 @@ Stand: 2. Dezember 2026
 - 15 vollständige HTML-Seiten, darunter sechs eigenständige Journalartikel.
 - Artikeltexte: 1.154, 1.195, 1.198, 1.215, 1.206 und 1.215 deutsche Wörter, ohne Navigation und Fußbereich.
 - 30 FAQ-Einträge mit jeweils 97–107 deutschen Wörtern in den Antworten.
-- „RWX Token“ ist in allen Artikeltiteln sowie allen FAQ-Fragen und Antworten enthalten.
+- „RWX-Token“ ist in allen Artikeltiteln sowie allen FAQ-Fragen und Antworten enthalten.
 - Sechs gemeinsame Navigationspunkte und eine einheitliche Gestaltung.
 - Ausschließlich Tokenvisualisierungen; keine Unternehmens- oder Büromockups im Paket.
 
